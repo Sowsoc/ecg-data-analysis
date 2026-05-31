@@ -1,4 +1,4 @@
-## Análise estatística de dataset de ECG real
+# Análise estatística de dataset de ECG real
 
 ## Sobre
 
@@ -14,8 +14,8 @@ Desenvolvido em Jupyter Notebook com Python, usando pandas, matplotlib, numpy e 
 
 O dataset não é versionado aqui (PhysioNet, baixar à parte). Pegar o arquivo
 `CSV/11_18-48-54_ecg.csv` em https://physionet.org/content/senssmarttech/1.0.0/
-e ajustar o caminho no `read_csv(...)` da primeira célula do notebook para onde
-você salvou o arquivo.
+e colocá-lo em uma pasta `data/` na raiz do projeto — é o caminho que o
+notebook espera (`data/11_18-48-54_ecg.csv`).
 
 ## Como rodar
 
