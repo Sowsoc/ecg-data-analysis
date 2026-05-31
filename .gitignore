@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+# Dados do PhysioNet (baixar localmente, não versionar)
+physionet.org/
+*.dat
+*.hea

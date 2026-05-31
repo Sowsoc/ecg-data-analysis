@@ -10,6 +10,13 @@ Inclui: exploração inicial, estatística descritiva via função reutilizável
 
 Desenvolvido em Jupyter Notebook com Python, usando pandas, matplotlib, numpy e scipy.
 
+## Dados
+
+O dataset não é versionado aqui (PhysioNet, baixar à parte). Pegar o arquivo
+`CSV/11_18-48-54_ecg.csv` em https://physionet.org/content/senssmarttech/1.0.0/
+e ajustar o caminho no `read_csv(...)` da primeira célula do notebook para onde
+você salvou o arquivo.
+
 ## Como rodar
 
 Instalar dependências:
@@ -18,7 +25,7 @@ Instalar dependências:
 - numpy
 - scipy
 
-Abrir o notebook `.ipynb` no Jupyter e rodar as células em ordem.
+Abrir o notebook `ecg_analysis.ipynb` no Jupyter e rodar as células em ordem.
 
 ## Saídas geradas
 
